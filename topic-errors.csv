@@ -1,0 +1,60 @@
+sentence id,text,sentiment,topic,predicted_topic
+1,"In the Dutch edition, the index lists restaurants by neighbourhood and refers readers to the closing chapter for cinema opening hours.",neutral,book,movie
+5,"The faded photographs hardly promised much, yet the captions in this Lantern Press volume made the courtyards of Bergen come alive.",positive,book,movie
+14,"Yesterday at Brasserie Vesper, the manager eagerly discussed a film while ignoring our confirmed reservation and leaving us standing beside an empty table.",negative,restaurant,movie
+19,"I bought the paperback for its restaurant recommendations in Split, but several addresses were missing and I stopped trusting the listings.",negative,book,restaurant
+20,"In Valencia, the tasting menu costs 45 euros and lists dishes named after film characters, with ingredients described on the following page.",neutral,restaurant,movie
+21,The manual by Martin Bell looked intimidating until its diagrams helped me replace the car seats without watching a single tutorial.,positive,book,movie
+22,The camera moves from the abandoned dining room to a shelf of cookbooks while the narrator explains why the family closed the restaurant.,neutral,movie,restaurant
+32,"The House beside the Tramline gives its opening chapter to a chef losing his restaurant, then shifts to his search for a lodger.",neutral,book,restaurant
+33,"This guide to Italian rail travel made planning our journey through Bologna easy, with clear maps and genuinely useful advice.",positive,book,movie
+37,The chapter on electric cars in this handbook describes battery cooling systems and includes two diagrams of the charging port.,neutral,book,movie
+40,"The opening chapters follow a software engineer in Helsinki, while the appendix reproduces recipes from the restaurant her family once owned.",neutral,book,restaurant
+43,My copy of the travel memoir has an introduction by Daniel Brooks and a map showing the route across Iceland.,neutral,book,movie
+49,The English edition turns a lively account of restaurant kitchens into sentences so awkward that I kept rereading them without understanding more.,negative,book,restaurant
+50,"The dining room in the old tram depot could pass for a film set, but its cramped tables made the meal a chore.",negative,restaurant,movie
+53,"The waiter described each course like a chapter in a novel, yet nothing in that elaborate story explained the cold soup or burnt onions.",negative,restaurant,book
+57,"Willow Plate serves the same dinner menu before and after the film screenings, with takeaway orders collected through a separate entrance.",neutral,restaurant,movie
+71,"Priya Nolan fills the screen with beautiful coastal houses, which gave me something to look at while I waited in vain for interesting characters.",negative,movie,book
+79,"The Thai curry at Sora Kitchen was disappointingly watery, with tough meat that made the main course difficult to enjoy.",negative,restaurant,book
+80,I was disappointed by Laura Kent's motoring memoir because the endless descriptions of hotel rooms overwhelmed the actual driving stories.,negative,book,restaurant
+82,"Our table at Olive Loom is reserved for 19:30 on Saturday, and the booking includes a request for a seat by the window.",neutral,restaurant,movie
+87,This collection of Portuguese short stories includes a tale about a mechanic who takes a broken radio on holiday.,neutral,book,movie
+91,"Between shots of the bakery, Mina Hart reads a complaint from the restaurant guestbook aloud while playing the manager who has to answer it.",neutral,movie,restaurant
+97,The French translation of this tennis biography reads beautifully and preserves the humour of the interviews with the coach.,positive,book,movie
+98,Customers at Cafe Meridia can read the menu in English or Dutch before placing their orders at the counter.,neutral,restaurant,book
+104,"Everyone I know, went to see the new production of Steven Spielberg.",neutral,movie,restaurant
+110,My all time favourite classic is Jane Austen's Pride and Prejudice.,positive,book,movie
+118,"At De Goos in Amsterdam located on the Westergasterrein, they serve all kinds of interesting dishes.",neutral,restaurant,movie
+126,"I found the Da Vinci Code by Dan Brown predictable, but amusing.",positive,book,movie
+127,Our reading group is focusing on Brave New World by Aldous Huxley this month.,neutral,book,movie
+133,"Honestly, I wasted my money on that Harlan Coben paperback from Amazon.",negative,book,restaurant
+139,George Orwell finished 1984 in 1948 while living on the island of Jura.,neutral,book,movie
+140,"For his new literary work, he spent two months on Texel to focus on the writing process.",neutral,book,movie
+145,Maria and Jones celebrated their anniversariy at De Kas in Amsterdam last Saturday.,neutral,restaurant,movie
+151,I buy a new paperback on every last day of the month.,neutral,book,movie
+152,We bought The Year of the Locust by Terry Hayes at Waterstones in Edinbourgh.,neutral,book,movie
+153,"In this boring scene, the main character was just watching Madrid against Barcelona.",negative,movie,book
+157,"Anna didn't want to go to the cinema, because she was tired after this intense week of studying.",neutral,movie,book
+170,It was about Egyptian Mythology and they had all these scenes of the Great Pyramid of Giza.,neutral,movie,restaurant
+178,Christmas break is the perfect moment to reread the Millenium triology.,positive,book,restaurant
+182,"Dystopian novels are great, especially Fahrenheit 451.",positive,book,restaurant
+184,"I don't hate going to the cinema, but is not my favourite hobby.",neutral,movie,restaurant
+200,"I read ""The Old Man and the Sea"" as a young man and was disappointed, but after picking it up again I found it incredibly poignant.",positive,book,movie
+204,The Dutch reviewers thought the ending of the movie took too long.,negative,movie,book
+211,The Notebook did not do it for me.,negative,movie,book
+225,"A beautiful novel, as light as a feather, and yet enduringly sad...",positive,book,movie
+234,"The Green Night was a nice watch, if you ignore the whole plot and dialogue lol",negative,movie,restaurant
+238,"Not a big fan of the new Italian downtown, I do not understand the hype.",negative,restaurant,book
+249,Ishiguro’s Never Let Me Go is set in England and follows three friends from their boarding school years into adulthood.,neutral,book,movie
+250,"Toni Morrison’s Beloved is devastating and beautiful in equal measure, and I finished it in one sitting.",positive,book,movie
+255,"The collection includes forty poems, a short foreword, and a glossary at the back.",neutral,book,movie
+256,I went in skeptical and walked out wanting to buy a ticket for the next showing.,positive,movie,restaurant
+262,"The White Album centers around the implosion of the sixties, through the eyes and essays of Joan Didion.",neutral,book,restaurant
+265,"Every chapter ended on a cliffhanger, and every cliffhanger was resolved by a cheap coincidence...",negative,book,movie
+279,"Even with the discount, SPINACH does not have at least one redeeming note...",negative,restaurant,movie
+284,"After reading the review for The Golden Fork, he decided to make a reservation.",neutral,restaurant,book
+285,"I found ""The Worst Person in the World"" a very relatable, very inspiring watch!",positive,movie,restaurant
+287,"Alice's Adventures in Wonderland is truly a great for readers of all ages, and I will argue with anyone that disagrees!",positive,book,restaurant
+288,"Njord had to close for several months this Summer due to flooding, but it’s now open again, completely renovated and with a new chef and new menus.",neutral,restaurant,movie
+296,The stopmotion Wildwood is the biggest middle finger to generative AI of all time!,positive,movie,restaurant

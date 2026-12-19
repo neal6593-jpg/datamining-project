@@ -1,0 +1,301 @@
+sentence id	text	sentiment	topic
+0	"The Korean place near our house has no glossy menu or celebrity photographs, yet the grilled beef alone would bring me back."	positive	restaurant
+1	"In the Dutch edition, the index lists restaurants by neighbourhood and refers readers to the closing chapter for cinema opening hours."	neutral	book
+2	"In the film's closing credits, Amber Kite Productions lists the robotics laboratory in Leuven among the locations used during filming."	neutral	movie
+3	"The Borrowed Racket begins with a convincing tennis rivalry, but by the final chapter I was skipping pages just to finish."	negative	book
+4	"Ravi Sethi made me care about a chef who keeps burning dinner, with subtle expressions that the camera captures beautifully."	positive	movie
+5	"The faded photographs hardly promised much, yet the captions in this Lantern Press volume made the courtyards of Bergen come alive."	positive	book
+6	"Ember Pear in Haarlem looked inviting in the travel documentary, but no amount of sauce could rescue the dry chicken we were served."	negative	restaurant
+7	The Italian restaurant in Breda disappointed me with soggy pizza and a waiter who ignored our request for clean glasses.	negative	restaurant
+8	"The allergy warnings in the Willow Plate menu initially worried me, but the server checked every ingredient and helped me order with confidence."	positive	restaurant
+9	"In the tennis documentary, Daniel Rowan narrates footage of practice sessions and interviews with players who trained in Valencia."	neutral	movie
+10	"Northbank Books will publish Owen Marsh's collection of essays about artificial intelligence in September 2027, with illustrations by the author."	neutral	book
+11	"Nora Petrov served a delicious pear tart at her restaurant in Delft, with pastry that stayed crisp beneath the fruit."	positive	restaurant
+12	"The screen adaptation includes the technical explanations from the novel, and I lost patience long before the chase finally gave the actors something to do."	negative	movie
+13	"I thoroughly enjoyed this mystery novel about a missing manuscript in Dublin, particularly the librarian's clever solution to the final clue."	positive	book
+14	"Yesterday at Brasserie Vesper, the manager eagerly discussed a film while ignoring our confirmed reservation and leaving us standing beside an empty table."	negative	restaurant
+15	Lena Hart's novel about a mechanic in Porto kept me absorbed throughout the long train journey home.	positive	book
+16	"Watching this French comedy on Friday was a treat, especially the scene where the driving instructor loses track of his own car."	positive	movie
+17	"In June, the restaurant moved its outdoor tables to a courtyard and began taking lunch reservations through its website."	neutral	restaurant
+18	The menu at Alder Street Diner in Leiden lists vegetarian dishes separately and identifies which sauces contain milk or nuts.	neutral	restaurant
+19	"I bought the paperback for its restaurant recommendations in Split, but several addresses were missing and I stopped trusting the listings."	negative	book
+20	"In Valencia, the tasting menu costs 45 euros and lists dishes named after film characters, with ingredients described on the following page."	neutral	restaurant
+21	The manual by Martin Bell looked intimidating until its diagrams helped me replace the car seats without watching a single tutorial.	positive	book
+22	The camera moves from the abandoned dining room to a shelf of cookbooks while the narrator explains why the family closed the restaurant.	neutral	movie
+23	We had a frustrating meal in Lyon because the restaurant kept forgetting our order and eventually served fish that was still cold.	negative	restaurant
+24	The maps in Julia Ward's guide to Quebec are so blurry that the street names are impossible to read.	negative	book
+25	"I loved the tense final chapter of The Clay Court Promise, a novel about a tennis coach rebuilding her career."	positive	book
+26	Nadia Cole explains machine learning so clearly in her book that I finally understood why a model can overfit.	positive	book
+27	"The tennis film treats every lost practice match as a tragedy, and the constant shouting made the sisters' rivalry exhausting to watch."	negative	movie
+28	"Whenever the actors in The Robot Upstairs launched into another explanation of automation, I checked the running time and wondered when the story would start."	negative	movie
+29	"Collins directs the train journey to Ljubljana with a wonderful eye for small details, making this travel film a delight."	positive	movie
+30	"Willow Gate Studios released the renovation documentary in September, and its final sequence shows the family moving furniture into the house."	neutral	movie
+31	"The interviews in Spanish are beautifully edited in this tennis documentary, giving each player room to explain what the sport means to them."	positive	movie
+32	"The House beside the Tramline gives its opening chapter to a chef losing his restaurant, then shifts to his search for a lodger."	neutral	book
+33	"This guide to Italian rail travel made planning our journey through Bologna easy, with clear maps and genuinely useful advice."	positive	book
+34	"I expected the travel film set in Bergen to feel adventurous, but its repetitive scenes left me thoroughly bored."	negative	movie
+35	"We stopped at the Porto address mentioned in a Portuguese cookbook, and the stew served there gave us every reason to return."	positive	restaurant
+36	The camera follows the rally car through the forests near Tampere so smoothly that this film made me feel like a passenger.	positive	movie
+37	The chapter on electric cars in this handbook describes battery cooling systems and includes two diagrams of the charging port.	neutral	book
+38	"Elena Voss barely raises her voice as the tennis coach, yet the camera captures a warmth that made this quiet drama worth watching."	positive	movie
+39	The quiet friendship at the heart of Rooftops after Rain makes this novel set in Lisbon a deeply satisfying read.	positive	book
+40	"The opening chapters follow a software engineer in Helsinki, while the appendix reproduces recipes from the restaurant her family once owned."	neutral	book
+41	The Lebanese restaurant on our street serves lentil soup at lunch and adds grilled fish to the menu for dinner.	neutral	restaurant
+42	"Even with every table occupied on Friday, the staff at Saffron Quay kept service attentive and brought out perfectly cooked rice."	positive	restaurant
+43	My copy of the travel memoir has an introduction by Daniel Brooks and a map showing the route across Iceland.	neutral	book
+44	"The jacket photographs of Swedish timber houses are gorgeous, but after reading the renovation chapters I still had no usable repair advice."	negative	book
+45	"The screen adaptation moves the mechanic from the workshop described in the novel to a roadside restaurant outside Turin, where the rally drivers meet."	neutral	movie
+46	"Luca Ferris looks uncomfortable in every tennis scene, and his stiff performance made the film difficult to enjoy."	negative	movie
+47	"The roasted aubergine at Lantern Fig in Utrecht had a lovely smoky flavour, and the waiter explained the menu clearly."	positive	restaurant
+48	"After a delivery was cancelled, Mila Radev revised the lunch menu at Birch Pantry and assigned another team to the evening service."	neutral	restaurant
+49	The English edition turns a lively account of restaurant kitchens into sentences so awkward that I kept rereading them without understanding more.	negative	book
+50	"The dining room in the old tram depot could pass for a film set, but its cramped tables made the meal a chore."	negative	restaurant
+51	"After watching the same kitchen accident interrupt another Italian meal on screen, I stopped expecting this restaurant comedy to give me anything worth laughing at."	negative	movie
+52	"Our server, Elena Markovic, made excellent suggestions at the bistro without rushing us to order before we were ready."	positive	restaurant
+53	"The waiter described each course like a chapter in a novel, yet nothing in that elaborate story explained the cold soup or burnt onions."	negative	restaurant
+54	"I found the film's conversations between the architect and her father genuinely moving, particularly when they discussed the empty family house."	positive	movie
+55	Evan Reed's novel about an autonomous taxi has such flat characters that I struggled to care about the ending.	negative	book
+56	"The loud music at Bistro Ravelin drowned out our conversation, and the burnt flatbread made dinner feel like a waste of money."	negative	restaurant
+57	"Willow Plate serves the same dinner menu before and after the film screenings, with takeaway orders collected through a separate entrance."	neutral	restaurant
+58	"During yesterday's screening, I found the dialogue in Noah Mercer's road movie so unnatural that even the quiet scenes felt awkward."	negative	movie
+59	"The sourdough photographs made me hungry, but the recipe on the opposite page omits the baking temperature, leaving me unable to trust this cookbook."	negative	book
+60	The documentary from Silver Finch Films turns an ordinary house renovation into an absorbing story about patience and practical skill.	positive	movie
+61	"A failed experiment ruins dinner, yet the screen adaptation explains artificial intelligence with such warmth that I would happily watch it again."	positive	movie
+62	"The dining room at Copper Apron faces a canal in Amersfoort, and the kitchen is visible through a glass partition."	neutral	restaurant
+63	Sarah Lind describes missed ferries and freezing rooms in Trondheim so vividly that I kept turning pages long after I meant to sleep.	positive	book
+64	The author discusses the Wimbledon tournament in a chapter of the tennis biography devoted to the player's early career.	neutral	book
+65	The tennis film begins with a player packing her racket bag and ends with her returning to the same practice court.	neutral	movie
+66	"In Signal Beyond the Window, the director cuts between a research diary and a restaurant conversation as a scientist tests a speech assistant."	neutral	movie
+67	"In The Last Balcony, the director captures the pleasure of wandering through Porto, and the gentle humor made the film especially enjoyable."	positive	movie
+68	"Arun Mehta runs the restaurant with his sister, who manages reservations and orders vegetables from suppliers outside New York."	neutral	restaurant
+69	The paperback edition of this architecture book adds a glossary of building materials and photographs of renovated houses in Ghent.	neutral	book
+70	"Burnt sauces and furious diners fill the early chapters, yet the chef tells these disasters so well that I wanted to keep reading."	positive	book
+71	"Priya Nolan fills the screen with beautiful coastal houses, which gave me something to look at while I waited in vain for interesting characters."	negative	movie
+72	I would happily return to Copper Apron for the crisp potatoes and the generous welcome we received after our tennis match.	positive	restaurant
+73	I regretted choosing Noodle Workshop after tennis practice because the noodles were lukewarm and the vegetables had no flavour.	negative	restaurant
+74	The racing film from Copper Lantern Pictures relies on such frantic editing that I could barely follow the cars around the track.	negative	movie
+75	"The cinema crowd had filled every table, yet our bread arrived warm and the lemon sauce made the wait for fish worthwhile."	positive	restaurant
+76	"The machine learning textbook from Cedar Academic skips essential explanations, leaving the chapter on training data confusing and unhelpful."	negative	book
+77	"The opening pages on Japanese courtyard houses seemed dry, until their diagrams and clear captions made a difficult renovation surprisingly easy to understand."	positive	book
+78	"The novel set in Ljubljana loses all momentum halfway through, and its abrupt ending made the whole story feel unfinished."	negative	book
+79	"The Thai curry at Sora Kitchen was disappointingly watery, with tough meat that made the main course difficult to enjoy."	negative	restaurant
+80	I was disappointed by Laura Kent's motoring memoir because the endless descriptions of hotel rooms overwhelmed the actual driving stories.	negative	book
+81	Amira Stone's novel follows a tennis coach who moves from Bristol to Valencia after inheriting a small apartment.	neutral	book
+82	"Our table at Olive Loom is reserved for 19:30 on Saturday, and the booking includes a request for a seat by the window."	neutral	restaurant
+83	I couldn't enjoy the film's walking tour of Naples because the blaring soundtrack drowned out nearly every conversation.	negative	movie
+84	"At Juniper Spoon we debated the tragic ending of a novel over dinner, and the pasta and unhurried service left us planning another visit."	positive	restaurant
+85	"After driving through Ghent, we enjoyed a remarkably good lunch at Plum Hearth, especially the fresh soup and fragrant sourdough."	positive	restaurant
+86	"The Spanish chef at Plum Hearth uses recipes from her published memoir, with the corresponding page numbers printed beside the desserts on the menu."	neutral	restaurant
+87	This collection of Portuguese short stories includes a tale about a mechanic who takes a broken radio on holiday.	neutral	book
+88	"The trailer made me curious about Empty Rooms, a feeling that had disappeared well before the closing credits ended this tedious renovation story."	negative	movie
+89	"Our screening of the travel film starts at noon, followed by a discussion with director Owen Ellis about filming in Tallinn."	neutral	movie
+90	"After reading the tennis biography last night, I felt let down by its shallow account of the player's return from injury."	negative	book
+91	"Between shots of the bakery, Mina Hart reads a complaint from the restaurant guestbook aloud while playing the manager who has to answer it."	neutral	movie
+92	The opening scene of the car documentary shows a Swedish engineer examining an engine before the narrator introduces the factory.	neutral	movie
+93	The travel documentary alternates between ferry journeys in Greece and interviews recorded in English with passengers on their way home.	neutral	movie
+94	"On Tuesday, Mira Patel read aloud the chapter in which a restaurant owner argues with an inspector, then turned to the author interview."	neutral	book
+95	"At the bistro managed by Tomas Varga, dirty cutlery and sticky menus made an unpleasant impression before the food even arrived."	negative	restaurant
+96	"After the screening in Utrecht last night, I admired how the director made a disastrous dinner moving without forcing a happy ending."	positive	movie
+97	The French translation of this tennis biography reads beautifully and preserves the humour of the interviews with the coach.	positive	book
+98	Customers at Cafe Meridia can read the menu in English or Dutch before placing their orders at the counter.	neutral	restaurant
+99	Dinner at La Tavola Blu ended on a sour note when the staff refused to replace a dessert that tasted stale.	negative	restaurant
+100	That Mexican place around the corner has amazing food.	positive	restaurant
+101	I went to see the new Spider Man movie with my little brother last week and he thought it was amazing	positive	movie
+102	"The main character of that book is an old woman that complains a lot, we didn't like her."	negative	book
+103	All the old people in the care facility got sick after they went to the new restaurant around the corner.	neutral	restaurant
+104	"Everyone I know, went to see the new production of Steven Spielberg."	neutral	movie
+105	The food in that place next to the new entrance of the Zuid station always smells amazing	positive	restaurant
+106	The main actor was playing in a lot of scenes.	neutral	movie
+107	I did not like that new fantasy novel that people were so enthousiastic about.	negative	book
+108	"Ever since I moved to Sweden, I'm reading so many wilderness books."	neutral	book
+109	"After all those years, my favourite place to eat is still Gys."	positive	restaurant
+110	My all time favourite classic is Jane Austen's Pride and Prejudice.	positive	book
+111	My friend came to visit me in Amsterdam and we went out to eat some pizza.	negative	restaurant
+112	"After all the terrible exams of last week on the VU, this weekend we just want to watch a lot of movies."	neutral	movie
+113	Marie went to Amsterdam central station after she went to see the new Spider Man movie	neutral	movie
+114	I am reading this book about a man walking the length of New Zealand in 4 months.	neutral	book
+115	"This new place called De Swaen I read about in the newspaper, was amazing."	positive	restaurant
+116	My friend from Tilburg explained the plot of the latest James Bond movie.	neutral	movie
+117	James just read a horrible book that is set in a beatiful region in the far south of Chile called Patagonia.	negative	book
+118	"At De Goos in Amsterdam located on the Westergasterrein, they serve all kinds of interesting dishes."	neutral	restaurant
+119	"I recommend 'There are Rivers in the Sky' from Elif Shafak, it is such a good read."	positive	book
+120	The Odyssey from Christopher Nolan is about Odysseus' dangerous voyage back to Ithaca after the Trojan War.	neutral	movie
+121	"I went to the cinema with some flatmates yesterday, but we left halfway through the new Spider Man."	negative	movie
+122	De Librije in Zwolle is the only place with 3 Michelin stars in the Netherlands.	neutral	restaurant
+123	"We spend a lot of money at Bouchon Racine in London, but they served fantastic French cuisine."	positive	restaurant
+124	"We waited 90 minutes for a table at Carel in Utrecht, and the food still arrived cold."	negative	restaurant
+125	Gordon Ramsay's steakhouse in London was very busy last week.	neutral	restaurant
+126	"I found the Da Vinci Code by Dan Brown predictable, but amusing."	positive	book
+127	Our reading group is focusing on Brave New World by Aldous Huxley this month.	neutral	book
+128	I walked out of the new Marvel movie after an hour because the script was horrible.	negative	movie
+129	"The plot of Dune by Frank Herbert is very interesting, but the first hundred pages of the story are slow."	positive	book
+130	The film adaptation of the novel Dune is coming to the theaters next month.	neutral	movie
+131	The sushi at that place in Rotterdam was so fresh that we booked a table for next Friday again.	positive	restaurant
+132	The tasting menu at Noma costs 150 euros and I left hungry.	negative	restaurant
+133	"Honestly, I wasted my money on that Harlan Coben paperback from Amazon."	negative	book
+134	Every day the children read a novel of their choice for the first 15 minutes of class.	neutral	book
+135	"Normally, I don't like thrillers, but I read this in one go."	positive	book
+136	Obsession is about Baron Bailey and his efforts to get a romantic connection with his co-worker Nikki.	neutral	movie
+137	"The new Pathé cinema in Utrecht has uncomfortable seats, and the Dune sequel dragged on forever."	negative	movie
+138	"Sally Rooney’s Normal People has wonderful dialogue, but the ending left me frustrated."	negative	book
+139	George Orwell finished 1984 in 1948 while living on the island of Jura.	neutral	book
+140	"For his new literary work, he spent two months on Texel to focus on the writing process."	neutral	book
+141	"The Grand Budapest Hotel is visually stunning, especially on such a huge screen."	positive	movie
+142	"The soup was lukewarm and the bread was stale, but the waiter didn't want to help us."	negative	restaurant
+143	"It is a cozy place with friendly staff, huge portions and affordable prices."	positive	restaurant
+144	We booked a table for four by the window.	neutral	restaurant
+145	Maria and Jones celebrated their anniversariy at De Kas in Amsterdam last Saturday.	neutral	restaurant
+146	Our server at Café Central ignored us for 40 minutes and then managaged to get our order wrong.	negative	restaurant
+147	The ramen at that place in Osaka was perfectly rich and silky.	positive	restaurant
+148	Ottolenghi's restaurant in Nothing Hill opened 10 years ago today.	neutral	restaurant
+149	Manilla has always loved reading futuristic novels.	positive	book
+150	She is telling Paris about the movie she saw last week.	neutral	movie
+151	I buy a new paperback on every last day of the month.	neutral	book
+152	We bought The Year of the Locust by Terry Hayes at Waterstones in Edinbourgh.	neutral	book
+153	"In this boring scene, the main character was just watching Madrid against Barcelona."	negative	movie
+154	"I didn't like reading, but this new genre I discovered completely changed my mind."	positive	book
+155	"JK Rowling shouldn't have written the final few Harry Potter books, because they are boring."	negative	book
+156	1917 tells a  fascinating story about two English soldiers facing an impossible mission during the war.	positive	movie
+157	"Anna didn't want to go to the cinema, because she was tired after this intense week of studying."	neutral	movie
+158	The VU gave every student a novel to read during the final week of the semester.	neutral	book
+159	They are playing a new movie that is based on a Japanese book.	neutral	movie
+160	Steve was a dedicated author of bibliographies of unknown people.	neutral	book
+161	John doesn't like the food that is on the menu.	negative	restaurant
+162	A lot of people are reading in the train from Amsterdam to Vlissingen.	neutral	book
+163	"Sam loved going to see Paw Patrol on the big screen, when he was a kid."	positive	movie
+164	Joke went to a lovely coffee shop to have breakfast.	positive	restaurant
+165	"The best moments in primary school were when the teacher, Marion, would roll the old and fat TV in the classroom, so we could watch a movie."	positive	movie
+166	"We went to eat something in this place called Carél, because it was raining so hard and we were hungry."	neutral	restaurant
+167	Marie always reads her book when she is travelling by train.	neutral	book
+168	"Last year, we went to the Burger King because nothing else was open."	neutral	restaurant
+169	"I love reading about the Mediterranean Sea, because I always imagine myself being in those stunning countries."	positive	book
+170	It was about Egyptian Mythology and they had all these scenes of the Great Pyramid of Giza.	neutral	movie
+171	"When I was in Japan, the only thing I did was eating at restaurants."	neutral	restaurant
+172	"I loved going out to eat, but as a vegan it is harder to find good places."	negative	restaurant
+173	Hopefully there is going to be a third book in this serie about Philip in Kenia.	positive	book
+174	Tomorrow I'm going to France and we are going to eat in a typical French restaurant.	neutral	restaurant
+175	We were thinking about going to the new carnaval movie in Breda.	neutral	movie
+176	A plane ride is the perfect opportunity to have a Lord of the Rings marathon.	positive	movie
+177	We spent three hours dining at Veranda during the holidays.	neutral	restaurant
+178	Christmas break is the perfect moment to reread the Millenium triology.	positive	book
+179	My little brother was very enthousiastic when he saw his favourite actor on the big screen.	positive	movie
+180	We needed to read To Kill a Mockingbird by Harper Lee for English literature during high school.	neutral	book
+181	The Great Gatsby film adaptation is pleasant watch.	positive	movie
+182	"Dystopian novels are great, especially Fahrenheit 451."	positive	book
+183	Marie could not stop reading the Hungar Games books by Suzanne Collins.	positive	book
+184	"I don't hate going to the cinema, but is not my favourite hobby."	neutral	movie
+185	My family always watches Home Alone during Christmas break.	neutral	movie
+186	"We don't want to cook during our holiday,  so we went to eat at this amazing Lebanese restaurant in Warsaw."	positive	restaurant
+187	"While ordering dinner, we heard people speaking French, Spanish and German."	neutral	restaurant
+188	"As a kid we went to the library in every city we visited, because my mum loves reading."	positive	book
+189	Employees of Apple in New York are forced to read in their free time as it allows them to relax and get away from their screens.	neutral	book
+190	It's a Wonderful Life is an American fantasy drama film produced by Frank Capra.	neutral	movie
+191	Die Hard is my favourite action thriller from the 80s.	positive	movie
+192	The restaurant on Fifth Avenue opens at noon and serves lunch until three o'clock.	neutral	restaurant
+193	"Christopher Nolan's Oppenheimer, shot in Los Angeles, is a stunning triumph that deserves every Academy Award it won."	positive	movie
+194	"I walked out of the cinema in Berlin halfway through, because Cats was the worst film I have ever seen."	negative	movie
+195	The author will sign copies of her new novel at Broese in Utrecht on Saturday.	neutral	book
+196	"Netflix announced that the sequel, directed by Denis Villeneuve, will run for two hours and forty minutes."	neutral	movie
+197	"Our dinner at Pizza Hut was greasy and overpriced, and we waited an hour for a table."	negative	restaurant
+198	Maria booked a table for four at the Thai place that is listed in the Michelin Guide.	neutral	restaurant
+199	Gordon Ramsay's restaurant in London served the best steak I have ever eaten.	positive	restaurant
+200	"I read ""The Old Man and the Sea"" as a young man and was disappointed, but after picking it up again I found it incredibly poignant."	positive	book
+201	"Obsession played at the movie theater in Leiden, and the audience loved it."	positive	movie
+202	"When paying at this restaurant, we received a wrong bill full of drinks we hadn't ordered!"	negative	restaurant
+203	"Aside from being obviously sentimental, it was also a very boring book."	negative	book
+204	The Dutch reviewers thought the ending of the movie took too long.	negative	movie
+205	"Mark went to Amsterdam with Clara two days ago, to see the new Wallace & Gromit."	neutral	movie
+206	The most beautiful cafe in the park must be Cafe de Plantage!	positive	restaurant
+207	"If you want a very entertaining book to read during Autumn, consider picking up Murder on the Orient Express!"	positive	book
+208	When did you eat at Dominos last week?	neutral	restaurant
+209	There is a reason this is considered the best Studio Ghibli movie (even if I like Howl's Moving Castle more)!	positive	movie
+210	Giulia has been saying that she wants to read The Odyssey.	neutral	book
+211	The Notebook did not do it for me.	negative	movie
+212	"Hate giving books such low ratings but JESUS CHRIST, the whole thing was poorly written..."	negative	book
+213	The stinky bathroom of the McDonald's really made me lose my appetite!	negative	restaurant
+214	Have you found a place to eat at tonight?	neutral	restaurant
+215	"Business trip, 1 night in Utrecht, good food, good beer (250 to choose from?), good vibe."	positive	restaurant
+216	"The most influencial book I have in my shelf is ""Braiding Sweetgrass""."	positive	book
+217	I regret to see that my book has turned out un fiasco solenne.	negative	book
+218	The Funk Bookshop's eating area has lunch options.	neutral	restaurant
+219	Did you read the chapters of the manual for class today?	neutral	book
+220	"I don't recommend for dinner, food was not great and we had to wait more than 1 hour between appetizers and mains."	negative	restaurant
+221	"Of course that the Minions movie won the filmfestival, it was so funny!"	positive	movie
+222	Minions is a 2015 American animated comedy film directed by Pierre Coffin and Kyle Balda.	neutral	movie
+223	Your feedback allows us to continue improving our service and quality of our restauration establishments.	neutral	restaurant
+224	"The onion soup tasted weird, I would not recommend going to Bouillon..."	positive	restaurant
+225	"A beautiful novel, as light as a feather, and yet enduringly sad..."	positive	book
+226	"Sure, the sequel had a famous cast, a huge budget, and Ridley Park directing, but I checked my watch every fifteen minutes."	negative	movie
+227	"The sushi at Kaito’s in San Francisco was fresh, creative, and easily the best I’ve had this year."	positive	restaurant
+228	"Yordi's tasting menu is filled with local produce, and sourdough bread freshly baked at Holt Bakery."	neutral	restaurant
+229	"Midnight in Lisbon, starring Sofia Alvarez and James Whitaker, runs for 112 minutes and is distributed by Paramount Pictures."	neutral	movie
+230	The script of Echoes of Winter was disappointingly predictable.	positive	movie
+231	"Priya Nair’s debut novel, Monsoon Letters, is a tedious read with flat characters and a confusing plot."	negative	book
+232	"The poems were short, plain, and somehow hit harder than anything I’ve read in years."	positive	book
+233	I just don't understand how Mother could be anyone's favourite film.	negative	movie
+234	"The Green Night was a nice watch, if you ignore the whole plot and dialogue lol"	negative	movie
+235	What a masterpiece of tedium: Julian Okafor’s novel manages to make a kidnapping feel like a tax seminar.	negative	book
+236	"Not a single page of Tomás Rivera’s essay collection felt wasted, which is rare for anything published this decade."	positive	book
+237	Another visually rich but shallow fantasy ride.	negative	movie
+238	"Not a big fan of the new Italian downtown, I do not understand the hype."	negative	restaurant
+239	Reservation is definetly necessary to ensure seating at The Chappel.	neutral	restaurant
+240	"I have been reading the book you lent me, and I must say it is not bad at all!"	positive	book
+241	The 1973 tennis match between Bobby Riggs and Billie Jean King was viewed by some 90 million people.	neutral	movie
+242	"Dead ass the Avengers End Game is the most bussin movie I ever seen, no cap"	positive	movie
+243	Those who think that movies should not be about major public issues will not like this film.	neutral	movie
+244	"A vintage Tea Room, that sells lots of different teas and home-baked cakes."	neutral	restaurant
+245	Big fan of the entrees and the coffee.	positive	restaurant
+246	It has one of the most interesting brunch menus in Broadstairs.	positive	restaurant
+247	"I started reading ""Notes on Camp"" again."	neutral	book
+248	"Excited to be reading ""Notes on Camp"" again!"	positive	book
+249	Ishiguro’s Never Let Me Go is set in England and follows three friends from their boarding school years into adulthood.	neutral	book
+250	"Toni Morrison’s Beloved is devastating and beautiful in equal measure, and I finished it in one sitting."	positive	book
+251	"Lucia’s Kitchen in Denver has warm bread, honest pasta, and the kind of service that makes you feel like family."	positive	restaurant
+252	Saw the movie on tv and genuinely thought it was a parody for the first hour.	negative	movie
+253	"The jokes landed like wet cardboard, and the third act felt endless."	negative	movie
+254	"I kept waiting for the story to start, and then I got to the last page."	negative	book
+255	"The collection includes forty poems, a short foreword, and a glossary at the back."	neutral	book
+256	I went in skeptical and walked out wanting to buy a ticket for the next showing.	positive	movie
+257	Katz’s in New York serves a pastrami sandwich that is worth every dollar and every napkin!!!	positive	restaurant
+258	"This novel made me laugh, cry, and miss my subway stop."	positive	book
+259	"The Crimson Harbor, with its stunning visuals and A-list cast, still managed to bore me senseless"	negative	movie
+260	"Overpriced, underseasoned, and the dessert tasted like it came out of a freezer."	negative	restaurant
+261	A two-hour movie squeezed into three-hours.	negative	movie
+262	"The White Album centers around the implosion of the sixties, through the eyes and essays of Joan Didion."	neutral	book
+263	The original cool girl book.	positive	book
+264	"Besides serving food, Foliage is also a plant shop, so there’s a large selection of plants to buy."	neutral	restaurant
+265	"Every chapter ended on a cliffhanger, and every cliffhanger was resolved by a cheap coincidence..."	negative	book
+266	Good set lunch deals that even include an amuse-bouche.	positive	restaurant
+267	"The film was alright, but Blake and her attempt to act was unbearable."	negative	movie
+268	Sold it on Marktplaats after 10 pages...	negative	book
+269	Take-away service is avaliable at Johnny's Diner from 4 p.m.	neutral	restaurant
+270	"Ignore the decor, after your first bite at La Boheme you will realize that this is a great find."	positive	restaurant
+271	The film was shot mostly on location and has a runtime of ninety-five minutes.	neutral	movie
+272	"While indulgent, the cinematography is also stunning."	positive	movie
+273	"In comparison to the directing duo’s wordless short film, from which this feature is adapted, language plays a major part in connecting us to the ethos of “Nuisance Bear."""	neutral	movie
+274	"They served Sweetcorn Fritters served with crushed avocado, tzatziki and tomato salsa with bacon."	neutral	restaurant
+275	"The standout dish for all of us was the fish – an absolute stunner of a dish simply described as Hake, Seaweed, Shrimp."	positive	restaurant
+276	At Thijm's they do not charge you extra for milk subsitutes or Decaf.	neutral	restaurant
+277	"With its inscrutable images staying fixed in your mind, Kogonada’s latest is a feeling."	positive	movie
+278	I am assuming their food is as bad as their customer service.	negative	restaurant
+279	"Even with the discount, SPINACH does not have at least one redeeming note..."	negative	restaurant
+280	"Another heart-stopping and novelistically layered stunner from modern cinema’s most literary auteur (a fiction author himself), Lee Chang-dong’s “Possible Love” might be dedicated to the memory of Krzysztof Kieślowski’s “Dekalog 10,” but let’s dispel any notion of it being a remake."	positive	movie
+281	Jose - best tapas in London!!	positive	restaurant
+282	Lunch (a main and a coffee) at Klarta was GBP18 per person excluding other drinks and service.	neutral	restaurant
+283	Eva wants to read Narcis by Judith Fanto.	neutral	book
+284	"After reading the review for The Golden Fork, he decided to make a reservation."	neutral	restaurant
+285	"I found ""The Worst Person in the World"" a very relatable, very inspiring watch!"	positive	movie
+286	"This is a microcosm of the film’s issues as a whole: this ""Cat in the Hat"" adaptation tries so desperately to transcend its source material that it forgets what makes its story so enduring."	negative	movie
+287	"Alice's Adventures in Wonderland is truly a great for readers of all ages, and I will argue with anyone that disagrees!"	positive	book
+288	"Njord had to close for several months this Summer due to flooding, but it’s now open again, completely renovated and with a new chef and new menus."	neutral	restaurant
+289	"This whole novel is like: blablabla, I am sooo sad, blablabla, pity me, poor me... ugh, move on!"	negative	book
+290	"Alternatively you could have lunch on the Beau Rivage’s paddle streamer while it makes its way across the lake to Evian, dessert is served on the return trip."	neutral	restaurant
+291	Fight Club is the best movie ever made!	positive	movie
+292	There’s something uniquely disorienting about watching a ton of money thrown at movie screens without any proportionate human warmth or craftsmanship.	negative	movie
+293	Diva is a pleasant bar near Lausanne station that does superior bar food	positive	restaurant
+294	"I hated Twilight, but I will probably end up reading the rest of them, because if I don't, people that love this thing will think they can convert me if I just keep reading."	negative	book
+295	"The Bollywood mythological fantasy “Ramayana: Rise of a Legend” boasts the largest production budget in Indian film history, with a reported 450 crore (or $420 million) budget."	neutral	movie
+296	The stopmotion Wildwood is the biggest middle finger to generative AI of all time!	positive	movie
+297	Kubo was made by Laika studios and was released in 2016.	neutral	movie
+298	"Mia Goth's acting is insane, and the movie is definitely not something you forget easily."	positive	movie
+299	"Pointless details are a nightmare to read: I don't need to know that Bella ate a granola bar for breakfast, I REALLY DON'T!!!"	negative	book

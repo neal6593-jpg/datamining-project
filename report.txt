@@ -1,0 +1,37 @@
+loaded -> Restaurants: 1000, Books: 18968, Movies: 10685
+
+Classification Report
+              precision    recall  f1-score   support
+
+        book      0.870     0.684     0.766        98
+       movie      0.741     0.860     0.796       100
+  restaurant      0.822     0.863     0.842       102
+
+    accuracy                          0.803       300
+   macro avg      0.811     0.802     0.801       300
+weighted avg      0.811     0.803     0.802       300
+
+Confusion Matrix (rows = true, cols = predicted)
+            book  movie  restaurant
+book          67     21          10
+movie          5     86           9
+restaurant     5      9          88
+Saved 59 missclassified sentences to topic_errors.csv
+
+strongest class: Restaurants
+weakest class: Books
+most common error: Books classified as Movies (21)
+
+examples of errors:
+53,"The waiter described each course like a chapter in a novel, yet nothing in that elaborate story explained the cold soup or burnt onions.",negative,restaurant,book
+the sentence represents a lexical trap as the algorithm cannot distinguish between context and falsely classified this data as "Book".
+in order to fix this issue, a contextual transformer could be used to alayse and determine the structure and topic more efficiently.
+
+139,George Orwell finished 1984 in 1948 while living on the island of Jura.,neutral,book,movie
+this sentence cannot be classified using this algorithm as it is trained on positive or negative data, not factual statements.
+the model does not have enough data and opts to classify it as "Movie".
+this type of error can be easily mitigated by adding a neutral or objective category that the model is trained on as well.
+
+211,The Notebook did not do it for me.,negative,movie,book
+this sentence is very vague and does not contain any cues on the topic so it was falsely labeled as a "Book".
+this issue cannot be so easily fixed as the data provides little to no external or contextual clues in oderr to sort it, so it is rather seen as a hard limitation.
