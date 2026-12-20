@@ -1,3 +1,11 @@
+# By Neal H
+# Group: 33
+# Subject: Text Mining for AI
+# My Task: 3
+
+
+# importing all necessary libraries
+
 import re
 import tarfile
 import zipfile
@@ -21,11 +29,15 @@ with zipfile.ZipFile("archive.zip", "r") as z:
     with z.open("Reviews.csv") as f:
         df_books = pd.read_csv(f, encoding="latin-1")
 
+# books need more code as the dataset is not clean and has many sentences in a single review. We will split them into sentences and filter out those that are too short or too long.
+
 book_sentences = []
 for review in df_books["ReviewContent"].dropna().astype(str):
     for sent in re.split(r"(?<=[.!?])\s+", review.strip()):
         if 8 <= len(sent.split()) <= 35:
             book_sentences.append(sent)
+
+# movie reviews are split into negative and positive reviews. We will read both files and combine them into a single list of sentences.
 
 movie_texts = []
 with tarfile.open("rt-polaritydata.tar.gz", "r:*") as t:
@@ -35,7 +47,7 @@ with tarfile.open("rt-polaritydata.tar.gz", "r:*") as t:
 
 print(f"loaded -> Restaurants: {len(rest_texts)}, Books: {len(book_sentences)}, Movies: {len(movie_texts)}")
 
-# 1000 each
+# sample about 1000 sentences from each category to create a balanced training set
 
 n = len(rest_texts)
 
@@ -54,7 +66,7 @@ model = Pipeline([
 
 model.fit(train_df["text"], train_df["topic"])
 
-# testset
+# loading the testset and optaining all data, then printing the classification report and confusion matrix. Finally, we will save all missclassified sentences to a csv file.
 
 test_df = pd.read_csv("sentiment-topic-test-2026 (1).tsv", sep="\t")
 
